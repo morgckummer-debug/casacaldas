@@ -14,7 +14,7 @@ export function Info({ lang }: { lang: Lang }) {
 
           <div className="mt-16 pt-10 border-t border-border">
             <p className="eyebrow mb-4">{tr.priceLabel}</p>
-            <p className="font-display text-5xl md:text-6xl text-olive">R$ 4.100.000</p>
+            <p className="font-display text-5xl md:text-6xl text-olive">R$ 3.750.000</p>
             <p className="mt-3 text-muted-foreground italic font-display text-lg">
               {tr.priceNote}
             </p>

@@ -29,7 +29,7 @@ export const t = {
       title: "Casa Caldas",
       eyebrow: "Teófilo Otoni · Minas Gerais",
       subtitle: "Casa de alto padrão à venda no bairro Fátima, Teófilo Otoni.",
-      facts: "5 quartos · 5.250 m² de terreno · 1.000 m² construídos · R$ 4.100.000",
+      facts: "5 quartos · 5.250 m² de terreno · 1.000 m² construídos · R$ 3.750.000",
       cta: "Agendar visita privada",
       ctaWhatsapp: "Falar no WhatsApp",
       scroll: "Role para descobrir",
@@ -147,7 +147,7 @@ export const t = {
       items: [
         {
           q: "Qual o valor da Casa Caldas?",
-          a: "O valor de referência é R$ 4.100.000, com possibilidade de negociação.",
+          a: "O valor de referência é R$ 3.750.000, com possibilidade de negociação.",
         },
         {
           q: "Qual o tamanho do imóvel?",
@@ -228,7 +228,7 @@ export const t = {
       title: "Casa Caldas",
       eyebrow: "Teófilo Otoni · Minas Gerais",
       subtitle: "Luxury house for sale in the Fátima neighborhood, Teófilo Otoni.",
-      facts: "5 bedrooms · 5,250 m² plot · 1,000 m² built · R$ 4,100,000",
+      facts: "5 bedrooms · 5,250 m² plot · 1,000 m² built · R$ 3,750,000",
       cta: "Schedule a Private Visit",
       ctaWhatsapp: "Chat on WhatsApp",
       scroll: "Scroll to discover",
@@ -346,7 +346,7 @@ export const t = {
       items: [
         {
           q: "What is the price of Casa Caldas?",
-          a: "The reference price is R$ 4,100,000, subject to negotiation.",
+          a: "The reference price is R$ 3,750,000, subject to negotiation.",
         },
         {
           q: "How large is the property?",
